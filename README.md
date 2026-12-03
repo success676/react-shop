@@ -73,3 +73,10 @@ This section has moved here: [https://facebook.github.io/create-react-app/docs/t
 # react-shop
 # react-shop
 # react-shop-fix
+
+<img width="1919" height="1079" alt="Screenshot_1" src="https://github.com/user-attachments/assets/5dc14e50-c1eb-49c7-899f-871e7c25a09c" />
+<img width="1919" height="1079" alt="Screenshot_2" src="https://github.com/user-attachments/assets/a7e27405-7f4b-45c9-87c1-ce6d1d161dc4" />
+<img width="1919" height="1079" alt="Screenshot_3" src="https://github.com/user-attachments/assets/b6a6faea-023d-4f98-ab54-371c0f0b7668" />
+<img width="1919" height="1079" alt="Screenshot_4" src="https://github.com/user-attachments/assets/b69e42b3-9727-4013-b7fc-e43b28ee46dc" />
+<img width="1919" height="1079" alt="Screenshot_5" src="https://github.com/user-attachments/assets/35714470-2e4d-48e4-92aa-f7b522c4787f" />
+
